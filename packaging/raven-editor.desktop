@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Raven Editor
+Name[zh_CN]=Raven 编辑器
+Comment=C11 desktop text editor built on Raven
+Comment[zh_CN]=基于 Raven 的 C11 桌面文本编辑器
+Exec=raven-editor %F
+TryExec=raven-editor
+Icon=raven-editor
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-python;text/x-shellscript;application/json;text/markdown;
+StartupNotify=true
+StartupWMClass=raven

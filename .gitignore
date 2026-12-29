@@ -1,0 +1,11 @@
+build/
+build-*/
+*.o
+*.a
+*.so
+*.ppm
+*.pam
+*.png.actual.png
+*.png.diff.png
+.cache/
+compile_commands.json
